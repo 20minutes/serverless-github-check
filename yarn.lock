@@ -2553,10 +2553,10 @@ semver@^7.3.8, semver@^7.8.6:
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
   integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
-serverless-esbuild@^1.59.1:
-  version "1.59.1"
-  resolved "https://registry.yarnpkg.com/serverless-esbuild/-/serverless-esbuild-1.59.1.tgz#e96a07e53368dbf5f99a9eff62bc8bc9b2c5d2c0"
-  integrity sha512-hg+uhy5puCqAsPs9X+2tsYZDdH5KMnVuLiSNZyF/yZamIuCoVYZtbMhaE+XwgblruERCg0uihp4duX+EMPx6Jg==
+serverless-esbuild@^1.60.0:
+  version "1.60.0"
+  resolved "https://registry.yarnpkg.com/serverless-esbuild/-/serverless-esbuild-1.60.0.tgz#f70db223c21d08dad803a7762a2946d4e9582d15"
+  integrity sha512-msBCVku2QCjCWdntHKObRYTbXBCC7yFQmMiH9t6QWU6mL4uO2dGW5/+sV5jtjBx4rkGFTBtv9QiUdYlB5ZM+Yw==
   dependencies:
     "@effect/platform-node" "^4.1.4"
     acorn "^8.8.1"
